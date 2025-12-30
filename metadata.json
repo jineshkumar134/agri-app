@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Unified National Agricultural Gateway",
+  "description": "A secure, multi-portal digital infrastructure for Indian agriculture, connecting farmers, traders, and government officials with dedicated high-security authentication flows.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
